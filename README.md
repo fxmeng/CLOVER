@@ -5,9 +5,9 @@ Memory-bounded inference in decoder-only language models is a major deployment c
 **Highlights:**
 - Pruning 70% of the Q-K head dimension in GPT-2 XL achieves perplexity comparable to vanilla pruning of just 8%.
 - Fine-tuning singular values outperforms LoRA, DoRA, HiRA, and PiSSA by 7.6%, 5.5%, 3.8%, and 0.7% respectively on commonsense tasks for LLaMA-2 7B.
-- Combined with [TransMLA](../TransMLA_NeurIPS_2025), achieves up to **11.1× speedup** over LLaMA-2-7B.
+- Combined with [TransMLA](https://github.com/MuLabPKU/TransArch/tree/main/TransMLA_NeurIPS_2025), achieves up to **11.1× speedup** over LLaMA-2-7B.
 
-[[Paper]](https://arxiv.org/abs/2411.17426) [[Standalone Repo]](https://github.com/fxmeng/CLOVER)
+[[Paper]](https://arxiv.org/abs/2411.17426)
 
 ## Overview
 
